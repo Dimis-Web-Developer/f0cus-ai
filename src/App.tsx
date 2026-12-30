@@ -11,6 +11,8 @@ import About from "./components/landing/About";
 import Overview from "./pages/studio/Overview";
 import Character from "./pages/studio/Characters";
 import Image from "./pages/studio/Images";
+import Project from "./pages/studio/Projects";
+import Script from "./pages/studio/Scripts";
 
 const App = () => {
   return (
@@ -28,11 +30,11 @@ const App = () => {
 
           <Route index element={<Overview />} />
 
-          <Route path="projects" element={<h1>Projects</h1>} />
+          <Route path="projects" element={<Project />} />
 
           <Route path="characters" element={<Character />} />
 
-          <Route path="scripts" element={<h1>Scripts</h1>} />
+          <Route path="scripts" element={<Script />} />
 
           <Route path="images" element={<Image />} />
 
