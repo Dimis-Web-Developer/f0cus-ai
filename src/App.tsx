@@ -13,6 +13,7 @@ import Character from "./pages/studio/Characters";
 import Image from "./pages/studio/Images";
 import Project from "./pages/studio/Projects";
 import Script from "./pages/studio/Scripts";
+import Video from "./pages/studio/Videos";
 
 const App = () => {
   return (
@@ -38,7 +39,7 @@ const App = () => {
 
           <Route path="images" element={<Image />} />
 
-          <Route path="videos" element={<h1>Videos</h1>} />
+          <Route path="videos" element={<Video />} />
 
         </Route>
 
