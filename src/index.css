@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-focus-navy: #080D29;
+  --color-focus-blue: #007BFF;
+  --color-focus-cyan: #00D4FF;
+  --color-focus-purple: #7C3AED;
+  --color-focus-orange: #FF9500;
+  --color-focus-card: #141C38;
+  --color-focus-border: #25304D;
+}
