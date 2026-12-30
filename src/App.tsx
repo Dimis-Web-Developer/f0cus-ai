@@ -8,6 +8,9 @@ import PublicLayout from "./layouts/PublicLayout";
 import StudioLayout from "./layouts/StudioLayout";
 import Home from "./pages/Home";
 import About from "./components/landing/About";
+import Overview from "./pages/studio/Overview";
+import Character from "./pages/studio/Characters";
+import Image from "./pages/studio/Images";
 
 const App = () => {
   return (
@@ -23,15 +26,15 @@ const App = () => {
         {/* AI Studio */}
         <Route path="ai-studio" element={<StudioLayout />}>
 
-          <Route index element={<h1>Overview</h1>} />
+          <Route index element={<Overview />} />
 
           <Route path="projects" element={<h1>Projects</h1>} />
 
-          <Route path="characters" element={<h1>Characters</h1>} />
+          <Route path="characters" element={<Character />} />
 
           <Route path="scripts" element={<h1>Scripts</h1>} />
 
-          <Route path="images" element={<h1>Images</h1>} />
+          <Route path="images" element={<Image />} />
 
           <Route path="videos" element={<h1>Videos</h1>} />
 
